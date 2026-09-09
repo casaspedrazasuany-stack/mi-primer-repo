@@ -2,4 +2,4 @@
 
 ## Soany Jimena Casas Pedraza
 
-# iifi
+# Logica Computacional
